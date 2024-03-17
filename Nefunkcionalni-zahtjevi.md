@@ -1,1 +1,0 @@
-## Izgled softvera
