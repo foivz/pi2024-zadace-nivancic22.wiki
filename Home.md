@@ -1,6 +1,6 @@
 
 # Naziv projekta
-(U redak iznad navedite naziv projekta koji ste dobili za analizu!)
+Sustav upravljanja gradskim prijevozom putnika
 
 ## Podaci o studentu
 
@@ -10,14 +10,14 @@ Niko Ivančić | nivancic22@foi.hr | 0016158076 | nivancic22
 
 
 ## Opis domene
-(Vlastitim riječima opišite domenu ili problem koji pokriva projekt vaše zadaće!)
+Želimo unaprijediti naš sustav koji se trenutno vodi "na papiru" kako bi održali kvalitetu na visokoj razini zato što se građani oslanjaju na nas kako bi im pružili prijevoz kako bi stigli na posao, školu, liječniku i drugim obavezama.
 
 ## Specifikacija projekta
-(Vlastitim riječima opišite zahtjeve za izradu ovog programskog proizvoda!)
+
 
 ## Zadatak
-(U root repozitorija učitajte zadatak koji ste dobili i potom ovdje stavite link na njegovo otvaranje!)
+
 
 ## Resursi
-(Zadaće je obvezno predati u obliku Wiki stranica na ovom repozitoriju. Slike i druge artefakte koje ćete koristiti na wiki stranicama smjestite u mapu dokumentacije u repozitoriju!)
+
 
