@@ -43,3 +43,14 @@ Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološko
 Kao što je navedeno pod ograničenja, moramo pretpostaviti da će se u budućnosti mijenjati autobusne linije, stanice i rasporedi te sustav mora biti prilagodljiv te se brzo ažurirati ukoliko dođe to takvih promjena. Također može doći do ažuriranja podataka ukoliko dođe do kvara autobusa ili nemogućnost vozača.  Ukratko naš softver ovisi o API-ju te ćemo morati ažurirati sustav ukoliko dođe do promjene API-ja.
 ### Ostalo
 Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta kada putnika skenira svoju kartu povećava se broj putnika no nije osmišljeno kako bi se evidentiralo ako je putnik izašao iz autobusa.  
+
+## Funkcionalni zahtjevi
+### Dinamika realizacije zahtjeva 
+## Nefunkcionalni zahtjevi
+### Izgled softvera
+### Upotrebljivost softvera
+### Perfomanse softvera
+### Izvođenje softvera i okruženje
+### Sigurnost i privatnost
+### Ostalo
+## Skice zaslona
