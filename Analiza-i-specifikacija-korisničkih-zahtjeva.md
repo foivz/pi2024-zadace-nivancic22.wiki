@@ -129,6 +129,14 @@ Način provjere|Korisnik će ukoliko je pretplaćen na liniju dobiti obavijesti 
 Prioritet[1-5]|4
 Izvor/porijeklo|Direktor društva AP
 ***
+Identifikator|FZ-11
+-------------|----
+Zahtjev|Pregledavanje prošlih vožnji
+Obrazloženje|Korisnici će moći pregledati prijašnje vožnje (skenirane QR kodove), ujedno će zaposlenik moći pregledati putovanja određenog putnika
+Način provjere|Ukoliko je korisnik putovao imati će listu sa prijašnjim vožnjama i informacijama
+Prioritet[1-5]|5
+Izvor/porijeklo|Direktor društva AP
+***
 ### Dinamika realizacije zahtjeva 
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
