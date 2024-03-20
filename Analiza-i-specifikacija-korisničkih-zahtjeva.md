@@ -28,9 +28,8 @@ Glavne funkcije sustava „bus+“ koje bi htjeli integrirati su sljedeće:
 7.	Kupnja karata – htjeli bi da putnici imaju mogućnost kupnje karata online preko našeg sustava
 8.	Skeniranje karata – htjeli bi da zaposlenici imaju mogućnost skeniranja QR koda s karata putnika
 9.	Evidencije koliko je putnika u busu – htjeli bi da svakim skeniranjem karata pri ulasku se ažurira broj trenutnih putnika
-10.	Lokacija buseva – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus 
-posjetio/koje je kašnjenje)
-11.     Prošlost vožnji - korisnik će moći pregledati sve svoje prijašnje vožnje, također će zaposlenik moći pregledati prošle vožnje određenog putnika
+10.	Lokacija buseva – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus posjetio/koje je kašnjenje)
+11.	Prošlost vožnji - korisnik će moći pregledati sve svoje prijašnje vožnje, također će zaposlenik moći pregledati prošle vožnje određenog putnika
 ### Karakteristike korisnika
 Sustav „bus+“ koristit će dva tipa korisnika. Ovisno o tipu računa s kojime se registriraju na sustav imati će različite mogućnosti. Zaposlenici moći će definirati vozne linije i redove i mijenjati raspored buseva odnosno voznih linija. Također će imati opciju pregleda statistike voznih linija, redova, stanica i sl. te će također moći napraviti strukturirani ispis tih podataka. S druge strane, kada se prijave korisnici na sustav imati će opciju pregledati raspored autobuseva, pretplatiti se na vozne linije kojima putuju kako bi dobili obavijesti o njihovom uskorom polasku. Također će moći pregledati obližnje buseve i kupiti online kartu. Ovisno o statusu korisnika (umirovljenik, student…) dobiti će popust na kupnju karata. Svi korisnici moći će upravljati svojim korisničkim računom (staviti profilnu sliku, promijeniti ime…). Korisnici će morati imati minimalnu razinu tehničke pismenosti te se moraju prijaviti svojim računom kako bi dobili pravo na gore spomenute funkcije.
 ### Ograničenja
