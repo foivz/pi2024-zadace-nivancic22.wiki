@@ -1,23 +1,43 @@
 
 
-## Podaci o studentu
+# Specifikacija softverskih zahtjeva za Sustav upravljanja gradskim prijevozom
+ ## Uvod
 
-Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime
-------------  | ------------------- | ----- | ---------------------
-Niko Ivančić | nivancic22@foi.hr | 0016158076 | nivancic22
-# Specifikacija zahtjeva korisnika
-Rbr. | Naziv poglavlja | Upute
------|-----------------|-------
-1.|Uvod|Ovo je uvod
-1.1|Svrha|Ovo je svrha
-1.2|Opseg|Ovo je opseg
+ ### Svrha
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav za upravljanje gradskim prijevozom. Njegova svrha je specificirati zahtjeve kako bi softverski tim mogao unaprijediti već postojeći sustav za upravljanje gradskim prijevozom putnika . Razlog tomu je što se postojeći sustav vodi „na papiru“ te je bitno unaprijediti poslovne procese naše firme kako bi podigli razinu kvalitete usluge zato što se mnogi broj putnika oslanja na naš gradski prijevoz kako bi na vrijeme stigli obaviti različite obaveze u gradu. Dokument je namijenjen softverskom timu kako bi lakše predočili kakav sustav mi želimo. 
+ ### Opseg
+Gradski autobusi Varaždin svakodnevno i redovito voze kroz grad i okolicu te će se novo osmišljeni sustav baviti moderniziranjem, odnosno digitaliziranjem trenutnog sustava. Sustav bi morao olakšati evidenciju putnika i autobusa te bi morao prikazivati u svakom trenu gdje se nalaze pojedini autobusi kako bi naši putnici mogli pratiti kada će doći njihov autobus i u koje vrijeme. 
+ Željeli bi da sustav prikuplja podatke o linijama, voznom redu, kašnjenju, stanicama i slično kako bi mogli na sastancima pomoću strukturiranog ispisa navedenih podataka raspravljati te unaprijediti dodatno naš sustav te po potrebi izmijeniti vozne linije i slično. Također želimo uvesti online kupovinu karata kako bi smanjili gužvu na stanicama te bi uveli čitač karata na ulaz u autobus kako sam vozač ne bih morao to činiti kako bi povećali efikasnost, odnosno ubrzali sam proces.  U samoj aplikaciji bi željeli da se korisnik može prijaviti svojim korisničkim računom te ukoliko je zaposlenik ili putnik, aplikacija mu dozvoljava pojedine funkcije. Uz sve navedeno znatno bi povećali učinkovitost našeg poslovanja te bi učinili gradski prijevoz pristupačnijim i jednostavnijim.
 
-## 1. Uvod
-### 1.1 Svrha
-### 1.2 Opseg
-### 1.3 Definicije, akronimi i skraćenice
-### 1.4 Reference
-### 1.5 Struktura dokumenta
-## 2. Općeniti opis
-### 2.1 
+ ### Definicije, akronimi i skraćenice
+Neke od skraćenice koje se koriste u sustavu su GPS i AP Varaždin. Neke definicije koje se koriste kod gradskih prijevoza, odnosno koje koristimo u sustavu su autobusni kolodvor, vozni red, pokazna karta, prtljaga i kartomat. „WS Pay“ , sustav koji se koristi pri online transakcijama označava Web Secure Payment Gateway. API koji također koristimo u našem sustavu je aplikacijsko programsko sučelje. Ono je skup određenih pravila i specifikacija koje programeri slijede tako da se mogu služiti uslugama ili resursima operacijskog sustava ili nekog drugog složenog programa, u ovom slučaju Google Maps Platform-a
+ ### Reference
+### Struktura dokumenta
+Ostatak dokumenta sadrži općeniti opis koji sadržava glavne funkcije proizvoda, karakteristike korisnika, ograničenja. Osim toga sadrži funkcionalne i nefunkcionalne zahtjeve te uz to skice zaslona. Funkcionalni zahtjevi su fokusirani na funkcije i ograničenja sustava te se svakom zahtjevu dodjeljuje jedinstveni identifikator. Nefunkcionalni zahtjevi se za razliku od funkcionalnih odnose na izgled softvera, upotrebljivost, perfomanse, izvođenje softvera i okruženja te sigurnost i privatnost. Skice zaslona koje se nalaze na dnu dokumenta sadrži vizualni prikaz značajka između korisnika i softverskog rješenja. Navedene skice napravljene su u alatu wireframe-a. Njihova svrha je predočimo vizualan prikaz kako bi htjeli da naš sustav izgleda te da opišemo kako bi htjeli da naša aplikacija radi.
+## Općeniti opis
+### Perspektiva proizvoda
+Naš sustav zvan „bus+“ bi znatno olakšao rad korisnika. Korisnicima, u ovom slučaju putnicima bi putem jednostavnog sučelja omogućio pregled nadolazećih autobuseva te bi prikazao njihovu trenutnu lokaciju u gradu Varaždinu uz integraciju gradskog prometnog sustava te GPS-a. Od API-jeva koristio bi sustav API od Google Maps Platforma kako bi integrirali lociranje vozila, prikazivanje stajališta i integraciju karata.  Spomenuto jednostavno sučelje olakšati će putnicima da uoče kada i od kuda polazi njihov autobus. Također bi sam sustav prikazao obližnje autobuseve. Prilikom kupnje karata naš sustav bi ovisio o sustavu „WS Pay“ preko kojega bi obavljali online transakcije. Korisnici će registriranjem na naš sustav moći pretplatiti se na neke autobusne linije te će dobivati obavijesti ovisno o pretplaćenim linijama. Također će korisnik ovisno o statusu (student, umirovljenik…) dobivati popuste na kupovinu karata. Sam sustav će našim zaposlenicima omogućiti strukturiran ispis svih podataka za pojedine linije, autobuse i sl. u .xlsx formatu. Prilikom ulaska u autobus, korisnici će skenirati karte na skeneru koji koriste također integrirani sustav Dynamsoft. Taj sustav skenira QR kod koji je dobiven prilikom online kupovine.
+### Funkcije proizvoda
+Glavne funkcije sustava „bus+“ koje bi htjeli integrirati su sljedeće:
+1.	Upravljanje korisničkim računom – htjeli bi da korisnik može kreirati svoj račun. Postojali bi računi za zaposlenike i računi za putnike i svaki bi imao različite funkcije.
+2.	Pregled/definiranje voznih linija, stanica – htjeli bi da zaposlenik može mijenjati stajališta, definirati nova stajališta te istu stvar za vozne linije i slične stvari.
+3.	Strukturiran ispis – htjeli bi da zaposlenici imaju pravo na strukturiran ispis svih prikupljenih podataka za pojedina stajališta, vozne linije i slično.
+4.	Pregled rasporeda – htjeli bi da putnici mogu pogledati raspored kada busevi polaze za određenu stanicu.
+5.	Raspored obližnjih linija – htjeli bi ukoliko putnici imaju uključeni GPS da im pokaže obližnje vozne linije 
+6.	Pretplaćivanje na vozne linije – putnici će se moći pretplatiti na neke vozne linije te će primati obavijesti za pretplaćene linije te će dobivati obavijesti ukoliko bus kasni ili je popust na karte ili slično.
+7.	Kupnja karata – htjeli bi da putnici imaju mogućnost kupnje karata online preko našeg sustava
+8.	Skeniranje karata – htjeli bi da zaposlenici imaju mogućnost skeniranja QR koda s karata putnika
+9.	Evidencije koliko je putnika u busu – htjeli bi da svakim skeniranjem karata pri ulasku se ažurira broj trenutnih putnika
+10.	Lokacija buseva – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus posjetio/koje je kašnjenje)
 
+### Karakteristike korisnika
+Sustav „bus+“ koristit će dva tipa korisnika. Ovisno o tipu računa s kojime se registriraju na sustav imati će različite mogućnosti. Zaposlenici moći će definirati vozne linije i redove i mijenjati raspored buseva odnosno voznih linija. Također će imati opciju pregleda statistike voznih linija, redova, stanica i sl. te će također moći napraviti strukturirani ispis tih podataka. S druge strane, kada se prijave korisnici na sustav imati će opciju pregledati raspored autobuseva, pretplatiti se na vozne linije kojima putuju kako bi dobili obavijesti o njihovom uskorom polasku. Također će moći pregledati obližnje buseve i kupiti online kartu. Ovisno o statusu korisnika (umirovljenik, student…) dobiti će popust na kupnju karata. Svi korisnici moći će upravljati svojim korisničkim računom (staviti profilnu sliku, promijeniti ime…). Korisnici će morati imati minimalnu razinu tehničke pismenosti te se moraju prijaviti svojim računom kako bi dobili pravo na gore spomenute funkcije.
+### Ograničenja
+Zahtjev pouzdanosti - Softversko rješenje mora biti stabilno i mora izdržat velik broj korisnika u vremenu
+Mobilna podrška – sustav mora sadržavati mobilnu podršku kako naši korisnici mogu „na putu“ provjeriti raspored autobusnih linija
+Sigurnost podataka – pošto se kupnja karata odvija online (bar dio), sustav mora bit siguran kako nebi došlo do krađe bankovnih podataka ili identiteta
+Prilagodljivost promjenama u infrastrukturi / prometu – ukoliko dođe do promjene u stajalištima ili rasporedu, mora bit sposoban brzim promjenama bez velikih poteškoća, mora bit prilagodljiv
+Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološkom pismenošću ili umirovljenici ili djeca te mora bit jednostavan
+
+### Pretpostavke i ovisnosti
+### Ostalo
