@@ -45,6 +45,90 @@ Kao što je navedeno pod ograničenja, moramo pretpostaviti da će se u budućno
 Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta kada putnika skenira svoju kartu povećava se broj putnika no nije osmišljeno kako bi se evidentiralo ako je putnik izašao iz autobusa.  
 
 ## Funkcionalni zahtjevi
+
+Identifikator|FZ-1
+-------------|----
+Zahtjev|Korisnici će imati pravo kreirati svoj račun te odabrati svoj status (umirovljenik, student...)
+Obrazloženje|Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
+Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcijama od putnika i njihovih računa
+Prioritet[1-5]|1
+Izvor/porijeklo|Uprava AP-a
+
+***
+
+Identifikator|FZ-2
+-------------|----
+Zahtjev|Pregled/definiranje voznih linija, stanica ovisno o korisničkom računu
+Obrazloženje|Zaposlenici će moći definirati/ažurirati vozne linije i stanice dok će putnici moći pregledati ih
+Način provjere|Zaposlenik će imati opciju edit dok će putnik imati opciju sort i filter
+Prioritet[1-5]|1
+Izvor/porijeklo|Uprava AP-a
+***
+Identifikator|FZ-3
+-------------|----
+Zahtjev|Pregled/definiranje rasporeda
+Obrazloženje|Zaposlenici može dodavati rasporede buseva (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede
+Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju sort i filter
+Prioritet[1-5]|1
+Izvor/porijeklo|Uprava AP-a
+***
+Identifikator|FZ-4
+-------------|----
+Zahtjev|Strukturiran ispis
+Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl.
+Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu
+Prioritet[1-5]|2
+Izvor/porijeklo|Uprava Autobusnog prijevoza
+***
+Identifikator|FZ-5
+-------------|----
+Zahtjev|Raspored obližnjih autobuseva
+Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti buseve i ujedno stanice u blizini
+Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored buseva u uskoro vrijeme
+Prioritet[1-5]|4
+Izvor/porijeklo|Direktor društva Autobusnog prijevoza
+***
+Identifikator|FZ-6
+-------------|----
+Zahtjev|Lokacija autobuseva
+Obrazloženje|Zaposlenici će moći radi sigurnosti pregledati u svakom trenutku gdje se koji autobus nalazi
+Način provjere|Zaposlenici će vidjeti zadnju stanicu koju je autobus posjetio
+Prioritet[1-5]|2
+Izvor/porijeklo|Uprava AP-a
+***
+Identifikator|FZ-7
+-------------|----
+Zahtjev|Kupnja karata online
+Obrazloženje|Korisnici će moći obaviti kupnju karata online
+Način provjere|Kupci će putem sustava WS Pay Obaviti online transakciju te dobiti QR kod kupljene karte
+Prioritet[1-5]|1
+Izvor/porijeklo|Uprava AP-a
+***
+Identifikator|FZ-8
+-------------|----
+Zahtjev|Skeniranje karte
+Obrazloženje|Kupci će pri ulazu u autobus skenirati svoju kartu 
+Način provjere|Ukoliko je karta važeća na ekranu će vam se pojaviti potvrda skeniranja
+Prioritet[1-5]|2
+Izvor/porijeklo|Uprava AP-a
+***
+Identifikator|FZ-9
+-------------|----
+Zahtjev|Evidencija putnika
+Obrazloženje|Svaki put prilikom skeniranja karte ažurirat će se broj putnika u autobusu
+Način provjere|Zaposlenici će prilikom gledatanja podataka vidjeti broj putnika u autobusu
+Prioritet[1-5]|1
+Izvor/porijeklo|Uprava AP-a
+***
+
+Identifikator|FZ-10
+-------------|----
+Zahtjev|Pretplaćivanja na vozne linije
+Obrazloženje|Korisnici će se moći pretplatiti na autobusne linije kojima često putuju kako bi dobivali obavijesti
+Način provjere|Korisnik će ukoliko je pretplaćen na liniju dobiti obavijesti o uskorom polasku i sl.
+Prioritet[1-5]|4
+Izvor/porijeklo|Direktor društva AP
+***
 ### Dinamika realizacije zahtjeva 
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
@@ -54,3 +138,4 @@ Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta
 ### Sigurnost i privatnost
 ### Ostalo
 ## Skice zaslona
+***
