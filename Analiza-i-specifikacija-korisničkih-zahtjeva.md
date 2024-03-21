@@ -76,7 +76,7 @@ Identifikator|FZ-4
 -------------|----
 Zahtjev|Strukturiran ispis
 Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl.
-Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu
+Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu uključujući vremenski period
 Prioritet[1-5]|2
 Izvor/porijeklo|Uprava Autobusnog prijevoza
 ***
@@ -92,23 +92,23 @@ Identifikator|FZ-6
 -------------|----
 Zahtjev|Lokacija autobuseva
 Obrazloženje|Zaposlenici će moći radi sigurnosti pregledati u svakom trenutku gdje se koji autobus nalazi
-Način provjere|Zaposlenici će vidjeti zadnju stanicu koju je autobus posjetio
+Način provjere|Zaposlenici će moći vidjeti za sve buseve koji trenutno voze zadnju stanicu koju su posjetili
 Prioritet[1-5]|2
 Izvor/porijeklo|Uprava AP-a
 ***
 Identifikator|FZ-7
 -------------|----
 Zahtjev|Kupnja karata online
-Obrazloženje|Korisnici će moći obaviti kupnju karata online
-Način provjere|Kupci će putem sustava WS Pay Obaviti online transakciju te dobiti QR kod kupljene karte
+Obrazloženje|Korisnici će moći obaviti kupnju karata online 
+Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju te dobiti QR kod kupljene karte
 Prioritet[1-5]|1
 Izvor/porijeklo|Uprava AP-a
 ***
 Identifikator|FZ-8
 -------------|----
-Zahtjev|Skeniranje karte
-Obrazloženje|Kupci će pri ulazu u autobus skenirati svoju kartu 
-Način provjere|Ukoliko je karta važeća na ekranu će vam se pojaviti potvrda skeniranja
+Zahtjev|Pregled karata
+Obrazloženje|Putnici će moći vidjeti svoje kupljene karte zajedno sa QR kodom karte, Zaposlenik će moći vidjeti sve karte koje je putnika X kupio
+Način provjere|Ukoliko korisnik ima, moći će vidjeti listu kupljenih karata, Zaposlenik će pretraživanjem putnika vidjeti sve njegove kupljene karte
 Prioritet[1-5]|2
 Izvor/porijeklo|Uprava AP-a
 ***
@@ -125,7 +125,7 @@ Identifikator|FZ-10
 -------------|----
 Zahtjev|Pretplaćivanja na vozne linije
 Obrazloženje|Korisnici će se moći pretplatiti na autobusne linije kojima često putuju kako bi dobivali obavijesti
-Način provjere|Korisnik će ukoliko je pretplaćen na liniju dobiti obavijesti o uskorom polasku i sl.
+Način provjere|Korisnik može putem gumba pretplati pretplatiti se na liniju te ukoliko je pretplaćen dobit će obavijesti o uskorom polasku i sl.
 Prioritet[1-5]|4
 Izvor/porijeklo|Direktor društva AP
 ***
