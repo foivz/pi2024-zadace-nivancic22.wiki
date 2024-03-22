@@ -84,7 +84,7 @@ Zahtjev|Strukturiran ispis
 Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl.
 Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu uključujući vremenski period
 Prioritet[1-5]|2
-Izvor/porijeklo|Uprava Autobusnog prijevoza
+Izvor/porijeklo|Uprava AP-a
 ***
 Identifikator|FZ-5
 -------------|----
@@ -92,7 +92,7 @@ Zahtjev|Raspored obližnjih autobuseva
 Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti buseve i ujedno stanice u blizini
 Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored buseva u uskoro vrijeme
 Prioritet[1-5]|4
-Izvor/porijeklo|Direktor društva Autobusnog prijevoza
+Izvor/porijeklo|Direktor društva AP-a
 ***
 Identifikator|FZ-6
 -------------|----
