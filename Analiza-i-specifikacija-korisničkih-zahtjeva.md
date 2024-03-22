@@ -12,6 +12,12 @@ Gradski autobusi Varaždin svakodnevno i redovito voze kroz grad i okolicu te ć
  ### Definicije, akronimi i skraćenice
 Neke od skraćenice koje se koriste u sustavu su GPS i AP Varaždin. Neke definicije koje se koriste kod gradskih prijevoza, odnosno koje koristimo u sustavu su autobusni kolodvor, vozni red, pokazna karta, prtljaga i kartomat. „WS Pay“ , sustav koji se koristi pri online transakcijama označava Web Secure Payment Gateway. API koji također koristimo u našem sustavu je aplikacijsko programsko sučelje. Ono je skup određenih pravila i specifikacija koje programeri slijede tako da se mogu služiti uslugama ili resursima operacijskog sustava ili nekog drugog složenog programa, u ovom slučaju Google Maps Platform-a
  ### Reference
+
+Popis linija koje koristi naš sustav gradskog prijevoza može se pregledati na sljedećem linku: https://varazdin.hr/upload/2023/08/kopija_finalno_linije_za_print_od_1-12-2021_64ed87414114d.pdf
+<br/>
+Osim popisa linija/stanica referenciramo se na članak 4. stavak 1. točka 26. Zakona o prijevozu u cestovnom prometu, temeljem Uredbe broj 181/2022 o pravima putnika u autobusnom prijevozu _ i izmjeni _Uredbe br. 2006/2004 (NN  127/13).  <br/> 
+Sustav mora biti usklađen s gradskim propisima i regulativama za javni prijevoz. Korišteni sustav "WS Pay" za online transakcije možete pronaći na slijedećem linku: https://www.wspay.info/cd/96/o-nama te se slijedeći link odnosi na Google Maps Platform API: https://developers.google.com/maps/apis-by-platform 
+
 ### Struktura dokumenta
 Ostatak dokumenta sadrži općeniti opis koji sadržava glavne funkcije proizvoda, karakteristike korisnika, ograničenja. Osim toga sadrži funkcionalne i nefunkcionalne zahtjeve te uz to skice zaslona. Funkcionalni zahtjevi su fokusirani na funkcije i ograničenja sustava te se svakom zahtjevu dodjeljuje jedinstveni identifikator. Nefunkcionalni zahtjevi se za razliku od funkcionalnih odnose na izgled softvera, upotrebljivost, perfomanse, izvođenje softvera i okruženja te sigurnost i privatnost. Skice zaslona koje se nalaze na dnu dokumenta sadrži vizualni prikaz značajka između korisnika i softverskog rješenja. Navedene skice napravljene su u alatu wireframe-a. Njihova svrha je predočimo vizualan prikaz kako bi htjeli da naš sustav izgleda te da opišemo kako bi htjeli da naša aplikacija radi.
 ## Općeniti opis
