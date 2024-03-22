@@ -58,7 +58,7 @@ Zahtjev|Korisnici će imati pravo kreirati svoj račun te odabrati svoj status (
 Obrazloženje|Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
 Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcijama od putnika i njihovih računa
 Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
 ***
 
@@ -68,7 +68,7 @@ Zahtjev|Pregled/definiranje voznih linija, stanica ovisno o korisničkom računu
 Obrazloženje|Zaposlenici će moći definirati/ažurirati vozne linije i stanice dok će putnici moći pregledati ih
 Način provjere|Zaposlenik će imati opciju edit dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-3
 -------------|----
@@ -76,7 +76,7 @@ Zahtjev|Pregled/definiranje rasporeda
 Obrazloženje|Zaposlenici može dodavati rasporede buseva (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede
 Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-4
 -------------|----
@@ -84,7 +84,7 @@ Zahtjev|Strukturiran ispis
 Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl.
 Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu uključujući vremenski period
 Prioritet[1-5]|2
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-5
 -------------|----
@@ -92,7 +92,7 @@ Zahtjev|Raspored obližnjih autobuseva
 Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti buseve i ujedno stanice u blizini
 Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored buseva u uskoro vrijeme
 Prioritet[1-5]|4
-Izvor/porijeklo|Direktor društva AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-6
 -------------|----
@@ -100,7 +100,7 @@ Zahtjev|Lokacija autobuseva
 Obrazloženje|Zaposlenici će moći radi sigurnosti pregledati u svakom trenutku gdje se koji autobus nalazi
 Način provjere|Zaposlenici će moći vidjeti za sve buseve koji trenutno voze zadnju stanicu koju su posjetili
 Prioritet[1-5]|2
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-7
 -------------|----
@@ -108,7 +108,7 @@ Zahtjev|Kupnja karata online
 Obrazloženje|Korisnici će moći obaviti kupnju karata online 
 Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju te dobiti QR kod kupljene karte
 Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-8
 -------------|----
@@ -116,15 +116,16 @@ Zahtjev|Pregled karata
 Obrazloženje|Putnici će moći vidjeti svoje kupljene karte zajedno sa QR kodom karte, Zaposlenik će moći vidjeti sve karte koje je putnika X kupio
 Način provjere|Ukoliko korisnik ima, moći će vidjeti listu kupljenih karata, Zaposlenik će pretraživanjem putnika vidjeti sve njegove kupljene karte
 Prioritet[1-5]|2
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
+
 Identifikator|FZ-9
 -------------|----
 Zahtjev|Evidencija putnika
 Obrazloženje|Svaki put prilikom skeniranja karte ažurirat će se broj putnika u autobusu
 Način provjere|Zaposlenici će prilikom gledatanja podataka vidjeti broj putnika u autobusu
 Prioritet[1-5]|1
-Izvor/porijeklo|Uprava AP-a
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 
 Identifikator|FZ-10
@@ -133,7 +134,7 @@ Zahtjev|Pretplaćivanja na vozne linije
 Obrazloženje|Korisnici će se moći pretplatiti na autobusne linije kojima često putuju kako bi dobivali obavijesti
 Način provjere|Korisnik može putem gumba pretplati pretplatiti se na liniju te ukoliko je pretplaćen dobit će obavijesti o uskorom polasku i sl.
 Prioritet[1-5]|4
-Izvor/porijeklo|Direktor društva AP
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-11
 -------------|----
@@ -141,7 +142,7 @@ Zahtjev|Pregledavanje prošlih vožnji
 Obrazloženje|Korisnici će moći pregledati prijašnje vožnje (skenirane QR kodove), ujedno će zaposlenik moći pregledati putovanja određenog putnika
 Način provjere|Ukoliko je korisnik putovao imati će listu sa prijašnjim vožnjama i informacijama
 Prioritet[1-5]|5
-Izvor/porijeklo|Direktor društva AP
+Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 ### Dinamika realizacije zahtjeva 
 Ne očekujemo da će svi zahtjevi biti realizirani u inicijalnoj verziji softvera. Prije svega htjeli bi da budu realizirani zahtjevi sa najvećim prioritetom (označen brojem "1" i "2"). To se odnosi na zahtjeve koji su nužni da bi sustav radio. To se odnosno na kreiranje računa, na dodavanje stanica i linija te ujedno i dodavanje rasporeda te pregled kreiranih linija i rasporeda te mogućnost kupnji karata online. Zatim evidencija putnika te strukturiran ispis. Ti zahtjevi su nama nužni jer smatramo da osmišljen sustav ne može bez njih funkcionirati te bi htjeli njih u prvobitnoj verziji kako bi vidjeli isplati li se uopće ulagati u sustav koji doprinosi zajednici te da dobimo_ feedback _korisnika kako bi mogli unaprijediti naš sustav.
@@ -153,51 +154,27 @@ Zatim kako bi olakšali korištenje sustava, dodali bi mogućnost pregledavanja 
 
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
-Zahtjev|Obrazloženje
--------|------------
-NZ-1|Željeli bismo da sustav ima jednostavno sučelje, pošto je sustav osmišljen za građane Varaždina, da svaka osoba se može njime koristiti, bilo ona visoko ili nisko tehnološki pismena. Htjeli bi da sustav koristi formalan stil te da koristi palete boja koje se nalaze na grbu Grada Varaždina. 
-<br/>
 
-Zahtjev|Obrazloženje
--------|------------
-NZ-2|Željeli bismo da kod kreiranja voznih linija da zaposlenik može uz liniju pridružiti neku boju kako bi putnici kod pregleda rasporeda lakše prepoznali linije i možda asocirali liniju s nekom bojom.
+NZ-1 - Željeli bismo da sustav ima jednostavno sučelje, pošto je sustav osmišljen za građane Varaždina, da svaka osoba se može njime koristiti, bilo ona visoko ili nisko tehnološki pismena. Htjeli bi da sustav koristi formalan stil te da koristi palete boja koje se nalaze na grbu Grada Varaždina.
+<br/>
+NZ-2 - Željeli bismo da kod kreiranja voznih linija da zaposlenik može uz liniju pridružiti neku boju kako bi putnici kod pregleda rasporeda lakše prepoznali linije i možda asocirali liniju s nekom bojom.
 
 ### Upotrebljivost softvera
-
-Zahtjev|Obrazloženje
--------|------------
-NZ-3|Sustav ima opciju povećavanja fonta kako bi olakšali korištenje sustava korisnicima s lošim vidom.
-
+NZ-3 - Sustav ima opciju povećavanja fonta kako bi olakšali korištenje sustava korisnicima s lošim vidom.
 <br/>
-
-Zahtjev|Obrazloženje
--------|------------
-NZ-4|Sustav ima opciju za daltoniste, pošto sustav koristi ujedno i boje za razlikovanje linija kako bi im olakšali korištenje sustava.
-
-
-
+NZ-4 - Sustav ima opciju za daltoniste, pošto sustav koristi ujedno i boje za razlikovanje linija kako bi im olakšali korištenje sustava.
 ### Perfomanse softvera
-
-
-Zahtjev|Obrazloženje
--------|------------
-NZ-5|Sustav je brz i responzivan kako bi naši korisnici mogli na vrijeme ili u žurbi pregledati raspored i kupiti kartu.
-
+NZ-5 - Sustav je brz i responzivan kako bi naši korisnici mogli na vrijeme ili u žurbi pregledati raspored i kupiti kartu.
 <br/>
-
-Zahtjev|Obrazloženje
--------|------------
-NZ-6|Sustav mora biti dostupan korisnicima cijeli dan  te može izdržati velik broj korisnika u isto vrijeme bez rušenja.
-
+NZ-6 - Sustav mora biti dostupan korisnicima cijeli dan  te može izdržati velik broj korisnika u isto vrijeme bez rušenja.
 <br/>
-
-Zahtjev|Obrazloženje
--------|------------
-NZ-7|Sustav mora biti dostupan korisnicima cijeli dan  te može izdržati velik broj korisnika u isto vrijeme bez rušenja.
-
-
-### Izvođenje softvera i okruženje
 ### Sigurnost i privatnost
+NZ-7 - Sustav mora redovno raditi _backup_ prikupljenih podataka ukoliko bi došlo do eventualnog pada sistema.
+<br/>
+NZ-8 - Prikupljenim informacijama o linijama i korisnicima imaju pristup samo ovlašteni korisnici.
+<br/>
+NZ-9 - Sustav mora osigurati zaštitu podataka pošto dolazi do online transakcija i korištenje privatnih podataka.
 ### Ostalo
+Nema dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
-***
+
