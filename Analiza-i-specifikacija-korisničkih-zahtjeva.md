@@ -168,14 +168,34 @@ Zahtjev|Obrazloženje
 -------|------------
 NZ-3|Sustav ima opciju povećavanja fonta kako bi olakšali korištenje sustava korisnicima s lošim vidom.
 
+<br/>
+
 Zahtjev|Obrazloženje
 -------|------------
 NZ-4|Sustav ima opciju za daltoniste, pošto sustav koristi ujedno i boje za razlikovanje linija kako bi im olakšali korištenje sustava.
 
-Zahtjev|Obrazloženje
-NZ-5|Sustav je brz i responzivan kako bi naši korisnici mogli na vrijeme ili u žurbi pregledati raspored i kupiti kartu.
+
 
 ### Perfomanse softvera
+
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-5|Sustav je brz i responzivan kako bi naši korisnici mogli na vrijeme ili u žurbi pregledati raspored i kupiti kartu.
+
+<br/>
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-6|Sustav mora biti dostupan korisnicima cijeli dan  te može izdržati velik broj korisnika u isto vrijeme bez rušenja.
+
+<br/>
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-7|Sustav mora biti dostupan korisnicima cijeli dan  te može izdržati velik broj korisnika u isto vrijeme bez rušenja.
+
+
 ### Izvođenje softvera i okruženje
 ### Sigurnost i privatnost
 ### Ostalo
