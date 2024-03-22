@@ -144,9 +144,37 @@ Prioritet[1-5]|5
 Izvor/porijeklo|Direktor društva AP
 ***
 ### Dinamika realizacije zahtjeva 
+Ne očekujemo da će svi zahtjevi biti realizirani u inicijalnoj verziji softvera. Prije svega htjeli bi da budu realizirani zahtjevi sa najvećim prioritetom (označen brojem "1" i "2"). To se odnosi na zahtjeve koji su nužni da bi sustav radio. To se odnosno na kreiranje računa, na dodavanje stanica i linija te ujedno i dodavanje rasporeda te pregled kreiranih linija i rasporeda te mogućnost kupnji karata online. Zatim evidencija putnika te strukturiran ispis. Ti zahtjevi su nama nužni jer smatramo da osmišljen sustav ne može bez njih funkcionirati te bi htjeli njih u prvobitnoj verziji kako bi vidjeli isplati li se uopće ulagati u sustav koji doprinosi zajednici te da dobimo_ feedback _korisnika kako bi mogli unaprijediti naš sustav.
+<br/>
+Zatim kako bi olakšali korištenje sustava, dodali bi mogućnost pregledavanja prijašnjih vožnji, pretplaćivanje na neke vozne linije i ostale značajke koje su naši korisnici nama putem _feedbacka_ predložili.
+
+
+
+
 ## Nefunkcionalni zahtjevi
 ### Izgled softvera
+Zahtjev|Obrazloženje
+-------|------------
+NZ-1|Željeli bismo da sustav ima jednostavno sučelje, pošto je sustav osmišljen za građane Varaždina, da svaka osoba se može njime koristiti, bilo ona visoko ili nisko tehnološki pismena. Htjeli bi da sustav koristi formalan stil te da koristi palete boja koje se nalaze na grbu Grada Varaždina. 
+<br/>
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-2|Željeli bismo da kod kreiranja voznih linija da zaposlenik može uz liniju pridružiti neku boju kako bi putnici kod pregleda rasporeda lakše prepoznali linije i možda asocirali liniju s nekom bojom.
+
 ### Upotrebljivost softvera
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-3|Sustav ima opciju povećavanja fonta kako bi olakšali korištenje sustava korisnicima s lošim vidom.
+
+Zahtjev|Obrazloženje
+-------|------------
+NZ-4|Sustav ima opciju za daltoniste, pošto sustav koristi ujedno i boje za razlikovanje linija kako bi im olakšali korištenje sustava.
+
+Zahtjev|Obrazloženje
+NZ-5|Sustav je brz i responzivan kako bi naši korisnici mogli na vrijeme ili u žurbi pregledati raspored i kupiti kartu.
+
 ### Perfomanse softvera
 ### Izvođenje softvera i okruženje
 ### Sigurnost i privatnost
