@@ -33,11 +33,11 @@ Glavne funkcije sustava „bus+“ koje bi htjeli integrirati su sljedeće:
 ### Karakteristike korisnika
 Sustav „bus+“ koristit će dva tipa korisnika. Ovisno o tipu računa s kojime se registriraju na sustav imati će različite mogućnosti. Zaposlenici moći će definirati vozne linije i redove i mijenjati raspored buseva odnosno voznih linija. Također će imati opciju pregleda statistike voznih linija, redova, stanica i sl. te će također moći napraviti strukturirani ispis tih podataka. S druge strane, kada se prijave korisnici na sustav imati će opciju pregledati raspored autobuseva, pretplatiti se na vozne linije kojima putuju kako bi dobili obavijesti o njihovom uskorom polasku. Također će moći pregledati obližnje buseve i kupiti online kartu. Ovisno o statusu korisnika (umirovljenik, student…) dobiti će popust na kupnju karata. Svi korisnici moći će upravljati svojim korisničkim računom (staviti profilnu sliku, promijeniti ime…). Korisnici će morati imati minimalnu razinu tehničke pismenosti te se moraju prijaviti svojim računom kako bi dobili pravo na gore spomenute funkcije.
 ### Ograničenja
-Zahtjev pouzdanosti - Softversko rješenje mora biti stabilno i mora izdržat velik broj korisnika u vremenu
-Mobilna podrška – sustav mora sadržavati mobilnu podršku kako naši korisnici mogu „na putu“ provjeriti raspored autobusnih linija
+Zahtjev pouzdanosti - Softversko rješenje mora biti stabilno i mora izdržat velik broj korisnika u vremenu.
+Mobilna podrška – sustav mora sadržavati mobilnu podršku kako naši korisnici mogu „na putu“ provjeriti raspored autobusnih linija.
 Sigurnost podataka – pošto se kupnja karata odvija online (bar dio), sustav mora bit siguran kako nebi došlo do krađe bankovnih podataka ili identiteta
-Prilagodljivost promjenama u infrastrukturi / prometu – ukoliko dođe do promjene u stajalištima ili rasporedu, mora bit sposoban brzim promjenama bez velikih poteškoća, mora bit prilagodljiv
-Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološkom pismenošću ili umirovljenici ili djeca te mora bit jednostavan
+Prilagodljivost promjenama u infrastrukturi / prometu – ukoliko dođe do promjene u stajalištima ili rasporedu, mora bit sposoban brzim promjenama bez velikih poteškoća, mora bit prilagodljiv.
+Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološkom pismenošću ili umirovljenici ili djeca te mora bit jednostavan.
 
 ### Pretpostavke i ovisnosti
 Kao što je navedeno pod ograničenja, moramo pretpostaviti da će se u budućnosti mijenjati autobusne linije, stanice i rasporedi te sustav mora biti prilagodljiv te se brzo ažurirati ukoliko dođe to takvih promjena. Također može doći do ažuriranja podataka ukoliko dođe do kvara autobusa ili nemogućnost vozača.  Ukratko naš softver ovisi o API-ju te ćemo morati ažurirati sustav ukoliko dođe do promjene API-ja.
