@@ -54,22 +54,30 @@ Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta
 
 Identifikator|FZ-1
 -------------|----
-Zahtjev|Korisnici će imati pravo kreirati svoj račun te odabrati svoj status (umirovljenik, student...)
-Obrazloženje|Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
+Zahtjev|Kreiranje korisničkog računa
+Obrazloženje|Omogućujemo korisnicima kreiranje svoga računa te biranje svog statusa (umirovljenik, student). Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
 Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcijama od putnika i njihovih računa
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![FZ-1 - Kreiranje računa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/bf26305b-0ead-4f52-be3a-f0107a45cb7c)
 
 ***
 
 Identifikator|FZ-2
 -------------|----
-Zahtjev|Pregled/definiranje voznih linija, stanica ovisno o korisničkom računu
+Zahtjev|Pregled/definiranje voznih linija, stanica 
 Obrazloženje|Zaposlenici će moći definirati/ažurirati vozne linije i stanice dok će putnici moći pregledati ih
 Način provjere|Zaposlenik će imati opciju edit dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![Edit, dodaj linije](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/f265f624-7c8a-4cc0-877d-ca61dec80e74)
+![PutnikPretraživanje po stanicama Linijama](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/6e550749-735e-4cc4-b67d-8eed7f03bbc4)
+
 ***
+
+
 Identifikator|FZ-3
 -------------|----
 Zahtjev|Pregled/definiranje rasporeda
@@ -77,6 +85,9 @@ Obrazloženje|Zaposlenici može dodavati rasporede buseva (polazak, dolazak, sta
 Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![Rasporedlinija drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/63b30bf4-e8e7-4cf1-b533-2f90655ce089)
+
 ***
 Identifikator|FZ-4
 -------------|----
@@ -85,6 +96,9 @@ Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojed
 Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu uključujući vremenski period
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![StrukturiranIspis drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/0afb85b8-55f8-46a6-b805-7ceddd14cee3)
+
 ***
 Identifikator|FZ-5
 -------------|----
@@ -93,6 +107,9 @@ Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti buseve i ujedno 
 Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored buseva u uskoro vrijeme
 Prioritet[1-5]|4
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![BuseviUBlizini drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/274f544b-5736-4213-b2f7-d4722fb92c99)
+
 ***
 Identifikator|FZ-6
 -------------|----
@@ -101,6 +118,9 @@ Obrazloženje|Zaposlenici će moći radi sigurnosti pregledati u svakom trenutku
 Način provjere|Zaposlenici će moći vidjeti za sve buseve koji trenutno voze zadnju stanicu koju su posjetili
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![LokacijaBuseva drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/49087e6a-b824-4022-a3ec-1f380da5ff25)
+
 ***
 Identifikator|FZ-7
 -------------|----
@@ -109,6 +129,9 @@ Obrazloženje|Korisnici će moći obaviti kupnju karata online
 Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju te dobiti QR kod kupljene karte
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+![KupnjaKarata drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/09e44a5c-30b5-4053-ae35-36786785a5f2)
+
 ***
 Identifikator|FZ-8
 -------------|----
@@ -117,6 +140,8 @@ Obrazloženje|Putnici će moći vidjeti svoje kupljene karte zajedno sa QR kodom
 Način provjere|Ukoliko korisnik ima, moći će vidjeti listu kupljenih karata, Zaposlenik će pretraživanjem putnika vidjeti sve njegove kupljene karte
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
+
+
 ***
 
 Identifikator|FZ-9
