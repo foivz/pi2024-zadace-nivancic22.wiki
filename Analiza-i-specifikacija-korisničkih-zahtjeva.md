@@ -19,29 +19,29 @@ Osim popisa linija/stanica referenciramo se na članak 4. stavak 1. točka 26. Z
 Sustav mora biti usklađen s gradskim propisima i regulativama za javni prijevoz. Korišteni sustav "WS Pay" za online transakcije možete pronaći na slijedećem linku: https://www.wspay.info/cd/96/o-nama te se slijedeći link odnosi na Google Maps Platform API: https://developers.google.com/maps/apis-by-platform 
 
 ### Struktura dokumenta
-Ostatak dokumenta sadrži općeniti opis koji sadržava glavne funkcije proizvoda, karakteristike korisnika, ograničenja. Osim toga sadrži funkcionalne i nefunkcionalne zahtjeve te uz to skice zaslona. Funkcionalni zahtjevi su fokusirani na funkcije i ograničenja sustava te se svakom zahtjevu dodjeljuje jedinstveni identifikator. Nefunkcionalni zahtjevi se za razliku od funkcionalnih odnose na izgled softvera, upotrebljivost, perfomanse, izvođenje softvera i okruženja te sigurnost i privatnost. Skice zaslona koje se nalaze na dnu dokumenta sadrži vizualni prikaz značajka između korisnika i softverskog rješenja. Navedene skice napravljene su u alatu wireframe-a. Njihova svrha je predočimo vizualan prikaz kako bi htjeli da naš sustav izgleda te da opišemo kako bi htjeli da naša aplikacija radi.
+Ostatak dokumenta sadrži općeniti opis koji sadržava glavne funkcije proizvoda, karakteristike korisnika, ograničenja. Osim toga sadrži funkcionalne i nefunkcionalne zahtjeve te uz to skice zaslona. Funkcionalni zahtjevi su fokusirani na funkcije i ograničenja sustava te se svakom zahtjevu dodjeljuje jedinstveni identifikator. Nefunkcionalni zahtjevi se za razliku od funkcionalnih odnose na izgled softvera, upotrebljivost, performanse, izvođenje softvera i okruženja te sigurnost i privatnost. Skice zaslona koje se nalaze na dnu dokumenta sadrži vizualni prikaz značajka između korisnika i softverskog rješenja. Navedene skice napravljene su u alatu wireframe-a. Njihova svrha je predočimo vizualan prikaz kako bi htjeli da naš sustav izgleda te da opišemo kako bi htjeli da naša aplikacija radi.
 ## Općeniti opis
 ### Perspektiva proizvoda
-Naš sustav zvan „Bus+“ bi znatno olakšao rad korisnika. Korisnicima, u ovom slučaju putnicima bi putem jednostavnog sučelja omogućio pregled nadolazećih autobuseva te bi prikazao njihovu trenutnu lokaciju u gradu Varaždinu uz integraciju gradskog prometnog sustava te GPS-a. Od API-jeva koristio bi sustav API od Google Maps Platforma kako bi integrirali lociranje vozila, prikazivanje stajališta i integraciju karata.  Spomenuto jednostavno sučelje olakšati će putnicima da uoče kada i od kuda polazi njihov autobus. Također bi sam sustav prikazao obližnje autobuseve. Prilikom kupnje karata naš sustav bi ovisio o sustavu „WS Pay“ preko kojega bi obavljali online transakcije. Korisnici će registriranjem na naš sustav moći pretplatiti se na neke autobusne linije te će dobivati obavijesti ovisno o pretplaćenim linijama. Također će korisnik ovisno o statusu (student, umirovljenik…) dobivati popuste na kupovinu karata. Sam sustav će našim zaposlenicima omogućiti strukturiran ispis svih podataka za pojedine linije, autobuse i sl. u .xlsx formatu. Prilikom ulaska u autobus, korisnici će skenirati karte na skeneru koji koriste također integrirani sustav Dynamsoft. Taj sustav skenira QR kod koji je dobiven prilikom online kupovine.
+Naš sustav zvan „Bus+“ bi znatno olakšao rad korisnika. Korisnicima, u ovom slučaju putnicima bi putem jednostavnog sučelja omogućio pregled nadolazećih autobusa te bi prikazao njihovu trenutnu lokaciju u gradu Varaždinu uz integraciju gradskog prometnog sustava te GPS-a. Od API-jeva koristio bi sustav API od Google Maps Platforma kako bi integrirali lociranje vozila, prikazivanje stajališta i integraciju karata.  Spomenuto jednostavno sučelje olakšati će putnicima da uoče kada i od kuda polazi njihov autobus. Također bi sam sustav prikazao obližnje autobusa. Prilikom kupnje karata naš sustav bi ovisio o sustavu „WS Pay“ preko kojega bi obavljali online transakcije. Korisnici će registriranjem na naš sustav moći pretplatiti se na neke autobusne linije te će dobivati obavijesti ovisno o pretplaćenim linijama. Također će korisnik ovisno o statusu (student, umirovljenik…) dobivati popuste na kupovinu karata. Sam sustav će našim zaposlenicima omogućiti strukturiran ispis svih podataka za pojedine linije, autobuse i sl. u .xlsx formatu. Prilikom ulaska u autobus, korisnici će skenirati karte na skeneru koji koriste također integrirani sustav Dynamsoft. Taj sustav skenira QR kod koji je dobiven prilikom online kupovine.
 ### Funkcije proizvoda
 Glavne funkcije sustava „Bus+“ koje bi htjeli integrirati su sljedeće:
 1.	Upravljanje korisničkim računom – htjeli bi da korisnik može kreirati svoj račun. Postojali bi računi za zaposlenike i računi za putnike i svaki bi imao različite funkcije.
 2.	Pregled/definiranje voznih linija, stanica – htjeli bi da zaposlenik može mijenjati stajališta, definirati nova stajališta te istu stvar za vozne linije i slične stvari.
 3.	Strukturiran ispis – htjeli bi da zaposlenici imaju pravo na strukturiran ispis svih prikupljenih podataka za pojedina stajališta, vozne linije i slično.
-4.	Pregled rasporeda – htjeli bi da putnici mogu pogledati raspored kada busevi polaze za određenu stanicu.
+4.	Pregled rasporeda – htjeli bi da putnici mogu pogledati raspored kada autobusi polaze za određenu stanicu.
 5.	Raspored obližnjih linija – htjeli bi ukoliko putnici imaju uključeni GPS da im pokaže obližnje vozne linije 
 6.	Pretplaćivanje na vozne linije – putnici će se moći pretplatiti na neke vozne linije te će primati obavijesti za pretplaćene linije te će dobivati obavijesti ukoliko bus kasni ili je popust na karte ili slično.
 7.	Kupnja karata – htjeli bi da putnici imaju mogućnost kupnje karata online preko našeg sustava
 8.	Skeniranje karata – htjeli bi da zaposlenici imaju mogućnost skeniranja QR koda s karata putnika
-9.	Evidencije koliko je putnika u busu – htjeli bi da svakim skeniranjem karata pri ulasku se ažurira broj trenutnih putnika
-10.	Lokacija buseva – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus posjetio/koje je kašnjenje)
+9.	Evidencije koliko je putnika u busu – htjeli bi da svakim skeniranjem karata pri ulasku se ažurira broj trenutnih putnika te da zaposlenik može pregledati informacije o putnicima koji su bili o odabranom autobusu
+10.	Lokacija autobusa – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus posjetio/koje je kašnjenje)
 11.	Prošlost vožnji - korisnik će moći pregledati sve svoje prijašnje vožnje, također će zaposlenik moći pregledati prošle vožnje određenog putnika
 ### Karakteristike korisnika
-Sustav „bus+“ koristit će dva tipa korisnika. Ovisno o tipu računa s kojime se registriraju na sustav imati će različite mogućnosti. Zaposlenici moći će definirati vozne linije i redove i mijenjati raspored buseva odnosno voznih linija. Također će imati opciju pregleda statistike voznih linija, redova, stanica i sl. te će također moći napraviti strukturirani ispis tih podataka. S druge strane, kada se prijave korisnici na sustav imati će opciju pregledati raspored autobuseva, pretplatiti se na vozne linije kojima putuju kako bi dobili obavijesti o njihovom uskorom polasku. Također će moći pregledati obližnje buseve i kupiti online kartu. Ovisno o statusu korisnika (umirovljenik, student…) dobiti će popust na kupnju karata. Svi korisnici moći će upravljati svojim korisničkim računom (staviti profilnu sliku, promijeniti ime…). Korisnici će morati imati minimalnu razinu tehničke pismenosti te se moraju prijaviti svojim računom kako bi dobili pravo na gore spomenute funkcije.
+Sustav „bus+“ koristit će dva tipa korisnika. Ovisno o tipu računa s kojim se registriraju na sustav imati će različite mogućnosti. Zaposlenici moći će definirati vozne linije i redove i mijenjati raspored autobusa odnosno voznih linija. Također će imati opciju pregleda statistike voznih linija, redova, stanica i sl. te će također moći napraviti strukturirani ispis tih podataka. S druge strane, kada se prijave korisnici na sustav imati će opciju pregledati raspored autobusa, pretplatiti se na vozne linije kojima putuju kako bi dobili obavijesti o njihovom uskorom polasku. Također će moći pregledati obližnje autobusa i kupiti online kartu. Ovisno o statusu korisnika (umirovljenik, student…) dobiti će popust na kupnju karata. Svi korisnici moći će upravljati svojim korisničkim računom (staviti profilnu sliku, promijeniti ime…). Korisnici će morati imati minimalnu razinu tehničke pismenosti te se moraju prijaviti svojim računom kako bi dobili pravo na gore spomenute funkcije.
 ### Ograničenja
 Zahtjev pouzdanosti - Softversko rješenje mora biti stabilno i mora izdržat velik broj korisnika u vremenu.
 Mobilna podrška – sustav mora sadržavati mobilnu podršku kako naši korisnici mogu „na putu“ provjeriti raspored autobusnih linija.
-Sigurnost podataka – pošto se kupnja karata odvija online (bar dio), sustav mora bit siguran kako nebi došlo do krađe bankovnih podataka ili identiteta
+Sigurnost podataka – pošto se kupnja karata odvija online (bar dio), sustav mora bit siguran kako ne bi došlo do krađe bankovnih podataka ili identiteta
 Prilagodljivost promjenama u infrastrukturi / prometu – ukoliko dođe do promjene u stajalištima ili rasporedu, mora bit sposoban brzim promjenama bez velikih poteškoća, mora bit prilagodljiv.
 Mora se uzeti u obzir kako ovaj sustav mogu koristiti osobe s slabom tehnološkom pismenošću ili umirovljenici ili djeca te mora bit jednostavan.
 
@@ -81,7 +81,7 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 Identifikator|FZ-3
 -------------|----
 Zahtjev|Pregled/definiranje rasporeda
-Obrazloženje|Zaposlenici može dodavati rasporede buseva (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede
+Obrazloženje|Zaposlenici može dodavati rasporede autobusa (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede
 Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
@@ -102,9 +102,9 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 Identifikator|FZ-5
 -------------|----
-Zahtjev|Raspored obližnjih autobuseva
-Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti buseve i ujedno stanice u blizini
-Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored buseva u uskoro vrijeme
+Zahtjev|Raspored obližnjih autobusa
+Obrazloženje|Ukoliko putnici imaju uključeni GPS mogu vidjeti autobuse i ujedno stanice u blizini
+Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored autobusa u uskoro vrijeme
 Prioritet[1-5]|4
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
@@ -115,7 +115,7 @@ Identifikator|FZ-6
 -------------|----
 Zahtjev|Lokacija autobusa
 Obrazloženje|Zaposlenici će moći radi sigurnosti pregledati u svakom trenutku gdje se koji autobus nalazi
-Način provjere|Zaposlenici će moći vidjeti za sve buseve koji trenutno voze zadnju stanicu koju su posjetili
+Način provjere|Zaposlenici će moći vidjeti za sve autobuse koji trenutno voze zadnju stanicu koju su posjetili
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
@@ -149,7 +149,7 @@ Identifikator|FZ-9
 -------------|----
 Zahtjev|Evidencija putnika
 Obrazloženje|Svaki put prilikom skeniranja karte ažurirat će se broj putnika u autobusu te će zaposlenici moći pregledati evidenciju putnika za pojedini autobus
-Način provjere|Zaposlenici će prilikom gledatanja podataka vidjeti broj putnika u autobusu
+Način provjere|Zaposlenici će prilikom gledanja informacija o autobusu vidjeti broj putnika te informacija za pojedinog putnika
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
@@ -174,7 +174,7 @@ Prioritet[1-5]|5
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 ***
 ### Dinamika realizacije zahtjeva 
-Ne očekujemo da će svi zahtjevi biti realizirani u inicijalnoj verziji softvera. Prije svega htjeli bi da budu realizirani zahtjevi sa najvećim prioritetom (označen brojem "1" i "2"). To se odnosi na zahtjeve koji su nužni da bi sustav radio. To se odnosno na kreiranje računa, na dodavanje stanica i linija te ujedno i dodavanje rasporeda te pregled kreiranih linija i rasporeda te mogućnost kupnji karata online. Zatim evidencija putnika te strukturiran ispis. Ti zahtjevi su nama nužni jer smatramo da osmišljen sustav ne može bez njih funkcionirati te bi htjeli njih u prvobitnoj verziji kako bi vidjeli isplati li se uopće ulagati u sustav koji doprinosi zajednici te da dobimo_ feedback _korisnika kako bi mogli unaprijediti naš sustav.
+Ne očekujemo da će svi zahtjevi biti realizirani u inicijalnoj verziji softvera. Prije svega htjeli bi da budu realizirani zahtjevi sa najvećim prioritetom (označen brojem "1" i "2"). To se odnosi na zahtjeve koji su nužni da bi sustav radio. To se odnosno na kreiranje računa, na dodavanje stanica i linija te ujedno i dodavanje rasporeda te pregled kreiranih linija i rasporeda te mogućnost kupnji karata online. Zatim evidencija putnika te strukturiran ispis. Ti zahtjevi su nama nužni jer smatramo da osmišljen sustav ne može bez njih funkcionirati te bi htjeli njih u prvobitnoj verziji kako bi vidjeli isplati li se uopće ulagati u sustav koji doprinosi zajednici te da dobimo _ feedback _korisnika kako bi mogli unaprijediti naš sustav.
 <br/>
 Zatim kako bi olakšali korištenje sustava, dodali bi mogućnost pregledavanja prijašnjih vožnji, pretplaćivanje na neke vozne linije i ostale značajke koje su naši korisnici nama putem _feedbacka_ predložili.
 
