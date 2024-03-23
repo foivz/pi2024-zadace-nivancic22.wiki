@@ -207,27 +207,48 @@ NZ-9 - Sustav mora osigurati zaštitu podataka pošto dolazi do online transakci
 Nema dodatnih nefunkcionalnih zahtjeva.
 ## Skice zaslona
 U ovom poglavlju nalaze se skice zaslona koje sam prethodno koristio kod funkcionalnih zahtjeva.
-FZ-1 - Kreiranje računa
+
+### FZ-1 - Kreiranje računa
+<br/>
 ![LoginSIgnup](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/87bd8417-4dda-4e3f-ae1f-e9d8543588ec)
 
-FZ-2 - Pregled, definiranje voznih linija, stanica
+***
+### FZ-2 - Pregled, definiranje voznih linija, stanica
+<br/>
 ![Edit, dodaj linije](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/089e59d5-b865-4ed5-8bd8-4d539ff11922)
 ![PutnikPretraživanje po stanicama Linijama](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/bf03ac95-1689-4a4b-a443-014a77a13ad7)
+***
 
-FZ-3 - Pregled/definiranje rasporeda
+### FZ-3 - Pregled/definiranje rasporeda
+<br/>
 ![Rasporedlinija drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/5ff6e08c-02c4-47ae-b538-57e55e859221)
 
-FZ-4 - Strukturiran ispis
+***
+
+### FZ-4 - Strukturiran ispis
+<br/>
 ![StrukturiranIspis drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/b89f4057-9825-44c7-8a22-9c4c36dcaeee)
 
-FZ-5 - Raspored obližnjih autobuseva
+***
+
+### FZ-5 - Raspored obližnjih autobuseva
+<br/>
 ![BuseviUBlizini drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/3e995707-0f11-44e0-9c56-1e3f33a47974)
 
-FZ-6 - Lokacija autobuseva
+***
+
+### FZ-6 - Lokacija autobuseva
+<br/>
 ![LokacijaBuseva drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/4788cfd4-4412-4983-b9ca-d812fc5a9175)
 
-FZ-7 - Kupnja karata online
+***
+
+### FZ-7 - Kupnja karata online
+<br/>
 ![KupnjaKarata drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/13d03ce8-2af6-4a10-92df-1ba7e76e4064)
 
-FZ-9 - Evidencija putnika
+***
+
+### FZ-9 - Evidencija putnika
+<br/>
 ![Evidencija putnika drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/c7b9114f-e60b-49cf-b490-7829568ae4d3)
