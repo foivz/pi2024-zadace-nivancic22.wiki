@@ -15,7 +15,7 @@ Neke od skraćenice koje se koriste u sustavu su GPS i AP Varaždin. Neke defini
 
 Popis linija koje koristi naš sustav gradskog prijevoza može se pregledati na sljedećem linku: https://varazdin.hr/upload/2023/08/kopija_finalno_linije_za_print_od_1-12-2021_64ed87414114d.pdf
 <br/>
-Osim popisa linija/stanica referenciramo se na članak 4. stavak 1. točka 26. Zakona o prijevozu u cestovnom prometu, temeljem Uredbe broj 181/2022 o pravima putnika u autobusnom prijevozu _ i izmjeni _Uredbe br. 2006/2004 (NN  127/13).  <br/> 
+Osim popisa linija/stanica referenciramo se na članak 4. stavak 1. točka 26. Zakona o prijevozu u cestovnom prometu, temeljem Uredbe broj 181/2022 o pravima putnika u autobusnom prijevozu  i izmjeni Uredbe br. 2006/2004 (NN  127/13).  <br/> 
 Sustav mora biti usklađen s gradskim propisima i regulativama za javni prijevoz. Korišteni sustav "WS Pay" za online transakcije možete pronaći na slijedećem linku: https://www.wspay.info/cd/96/o-nama te se slijedeći link odnosi na Google Maps Platform API: https://developers.google.com/maps/apis-by-platform 
 
 ### Struktura dokumenta
@@ -32,7 +32,7 @@ Glavne funkcije sustava „Bus+“ koje bi htjeli integrirati su sljedeće:
 5.	Raspored obližnjih linija – htjeli bi ukoliko putnici imaju uključeni GPS da im pokaže obližnje vozne linije 
 6.	Pretplaćivanje na vozne linije – putnici će se moći pretplatiti na neke vozne linije te će primati obavijesti za pretplaćene linije te će dobivati obavijesti ukoliko bus kasni ili je popust na karte ili slično.
 7.	Kupnja karata – htjeli bi da putnici imaju mogućnost kupnje karata online preko našeg sustava
-8.	Skeniranje karata – htjeli bi da zaposlenici imaju mogućnost skeniranja QR koda s karata putnika
+8.	Skeniranje karata – htjeli bi da zaposlenici imaju mogućnost skeniranja QR koda s karata putnika te pregled kupljenih karata i njihovih QR kodova
 9.	Evidencije koliko je putnika u busu – htjeli bi da svakim skeniranjem karata pri ulasku se ažurira broj trenutnih putnika te da zaposlenik može pregledati informacije o putnicima koji su bili o odabranom autobusu
 10.	Lokacija autobusa – htjeli bi radi sigurnosti da znamo u svakom trenutku gdje se koji autobus nalazi (koja je zadnja stanica koju je autobus posjetio/koje je kašnjenje)
 11.	Prošlost vožnji - korisnik će moći pregledati sve svoje prijašnje vožnje, također će zaposlenik moći pregledati prošle vožnje određenog putnika
