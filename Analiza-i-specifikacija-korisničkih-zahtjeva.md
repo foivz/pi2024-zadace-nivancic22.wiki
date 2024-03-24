@@ -60,7 +60,7 @@ Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcij
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-1 - Kreiranje računa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/bf26305b-0ead-4f52-be3a-f0107a45cb7c)
+![Prijava drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/73e4642f-a55f-4668-afb7-43d0cea8804d)
 
 ***
 
@@ -72,8 +72,9 @@ Način provjere|Zaposlenik će imati opciju edit dok će putnik imati opciju sor
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-2 - Pregled/definiranje voznih linija, stanica - Zaposlenik](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/f265f624-7c8a-4cc0-877d-ca61dec80e74)
-![FZ-2 - Pregled/definiranje voznih linija, stanica - Putnik](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/6e550749-735e-4cc4-b67d-8eed7f03bbc4)
+![Edit, dodaj linije](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/988ba080-d05c-4330-ab3f-5545ce4b5ba4)
+![PutnikPretraživanje po stanicama Linijama](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/ca1fdfd7-d46a-478f-b7a0-e8b9062e03db)
+
 
 ***
 
@@ -86,7 +87,7 @@ Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju s
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-3 - Pregled/definiranje rasporeda](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/63b30bf4-e8e7-4cf1-b533-2f90655ce089)
+![RasporedLinija drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/b3604805-aea9-4b4c-a8a0-51c0bf1d4252)
 
 ***
 Identifikator|FZ-4
@@ -97,7 +98,7 @@ Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje 
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-4 - Strukturiran ispis](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/0afb85b8-55f8-46a6-b805-7ceddd14cee3)
+![strukturiranispis drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/8b924fa3-9370-437d-8be3-9b2e440ad2f5)
 
 ***
 Identifikator|FZ-5
@@ -108,7 +109,7 @@ Način provjere|Korisnik će na mapi vidjeti označene stanice te raspored autob
 Prioritet[1-5]|4
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-5 - Raspored obližnjih autobuseva](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/274f544b-5736-4213-b2f7-d4722fb92c99)
+![Buseviublizini drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/68302b54-f9b8-4fb6-bea7-9f1df7961caa)
 
 ***
 Identifikator|FZ-6
@@ -119,7 +120,7 @@ Način provjere|Zaposlenici će moći vidjeti za sve autobuse koji trenutno voze
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-6- Lokacija autobusa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/49087e6a-b824-4022-a3ec-1f380da5ff25)
+![Lokacijabuseva drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/f8f52c99-043b-4c79-8985-dccf237391f0)
 
 ***
 Identifikator|FZ-7
@@ -130,7 +131,7 @@ Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju. Uko
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-7 - Kupnja karata online](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/09e44a5c-30b5-4053-ae35-36786785a5f2)
+![KupnjaKarata drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/8ca238e7-3084-42dd-9d9a-346455f4f6da)
 
 
 ***
@@ -153,7 +154,7 @@ Način provjere|Zaposlenici će prilikom gledanja informacija o autobusu vidjeti
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
-![FZ-9 - Evidencija putnika](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/7e8d30b3-7b0e-423e-bbd8-a569ae9b2dc4)
+![Evidencija putnika drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/0688de99-5e82-4041-95fb-638d70447ef6)
 
 ***
 
@@ -211,52 +212,54 @@ U ovom poglavlju nalaze se skice zaslona koje sam prethodno koristio kod funkcio
 ### FZ-1 - Kreiranje računa
 <br/>
 
-![FZ-1 - Kreiranje računa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/87bd8417-4dda-4e3f-ae1f-e9d8543588ec)
+![Prijava drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/fa1a577a-b72b-468c-86b3-0604c80bc144)
 
 ***
 ### FZ-2 - Pregled, definiranje voznih linija/stanica
 <br/>
 
-![FZ-2 - Pregled/definiranje voznih linija/stanica - Zaposlenik](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/089e59d5-b865-4ed5-8bd8-4d539ff11922)
-![FZ-2 - Pregled/definiranje voznih linija/stanica - Putnik](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/bf03ac95-1689-4a4b-a443-014a77a13ad7)
+![Edit, dodaj linije](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/395bf063-2590-4919-b190-e9df285de5d7)
+![PutnikPretraživanje po stanicama Linijama](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/406f01c4-a56e-48ee-a30e-4d133d13bccb)
+
 ***
 
 ### FZ-3 - Pregled/definiranje rasporeda
 <br/>
 
-![FZ-3 - Pregled/definiranje rasporeda](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/5ff6e08c-02c4-47ae-b538-57e55e859221)
+![RasporedLinija drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/461379d0-b3cd-4800-a7fc-a4081744c562)
 
 ***
 
 ### FZ-4 - Strukturiran ispis
 <br/>
 
-![FZ-4 - Strukturiran ispis](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/b89f4057-9825-44c7-8a22-9c4c36dcaeee)
+![strukturiranispis drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/0379ca78-25b5-47f6-b37c-628fd4257575)
 
 ***
 
 ### FZ-5 - Raspored obližnjih autobusa
 <br/>
 
-![FZ-5 - Raspored obližnjih autobusa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/3e995707-0f11-44e0-9c56-1e3f33a47974)
+![Buseviublizini drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/dbd4ebbe-46fb-4425-bf72-0c3baabc47c4)
 
 ***
 
 ### FZ-6 - Lokacija autobusa
 <br/>
 
-![FZ-6 - Lokacija autobusa](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/4788cfd4-4412-4983-b9ca-d812fc5a9175)
+![Lokacijabuseva drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/bc9a0070-e151-4483-9750-ebab41215b8b)
 
 ***
 
 ### FZ-7 - Kupnja karata online
 <br/>
 
-![FZ-7 - Kupnja karata online](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/13d03ce8-2af6-4a10-92df-1ba7e76e4064)
+![KupnjaKarata drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/44ef25bb-f050-4ec5-be95-7b1abfe4b3f3)
 
 ***
 
 ### FZ-9 - Evidencija putnika
 <br/>
 
-![FZ-9 - Evidencija putnika](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/c7b9114f-e60b-49cf-b490-7829568ae4d3)
+![Evidencija putnika drawio](https://github.com/foivz/pi2024-zadace-nivancic22/assets/162139109/cebb2f3f-05f1-4dee-aacd-99e6dc92ab42)
+
