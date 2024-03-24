@@ -55,7 +55,7 @@ Naš sustav bi trebao voditi evidenciju trenutnih putnika u autobusu. Svaki puta
 Identifikator|FZ-1
 -------------|----
 Zahtjev|Kreiranje korisničkog računa
-Obrazloženje|Omogućujemo korisnicima kreiranje svoga računa te biranje svog statusa (umirovljenik, student). Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije
+Obrazloženje|Omogućujemo korisnicima kreiranje svoga računa te biranje svog statusa (umirovljenik, student). Ovisno je li korisnički račun od putnika ili zaposlenika, korisnik će imati različite funkcije. Zaposleniku je pridružen njegov identifikacijski broj.
 Način provjere|Zaposlenici će imati drugačije sučelje sa drugačijim funkcijama od putnika i njihovih računa
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
@@ -67,7 +67,7 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 Identifikator|FZ-2
 -------------|----
 Zahtjev|Pregled/definiranje voznih linija, stanica 
-Obrazloženje|Zaposlenici će moći definirati/ažurirati vozne linije i stanice dok će putnici moći pregledati ih
+Obrazloženje|Zaposlenici će moći definirati/ažurirati vozne linije i stanice (odrediti vrijeme polaska, stanice s koje polazi...), a Putnici će jedino imati opciju pregledati vozne linije, stanice i linije te ih sortirati po stanici ili vremenu.
 Način provjere|Zaposlenik će imati opciju edit dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
@@ -81,7 +81,7 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 Identifikator|FZ-3
 -------------|----
 Zahtjev|Pregled/definiranje rasporeda
-Obrazloženje|Zaposlenici može dodavati rasporede autobusa (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede
+Obrazloženje|Zaposlenici mogu dodavati rasporede autobusa (polazak, dolazak, stajanja...) dok će putnici samo pregledavati te rasporede. Zaposlenik može pridruživati boje elementima u rasporedu radi asocijacije i lakšeg raspoznavanja.
 Način provjere|Zaposlenici će imati opciju edit, dok će putnik imati opciju sort i filter
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
@@ -92,7 +92,7 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 Identifikator|FZ-4
 -------------|----
 Zahtjev|Strukturiran ispis
-Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl.
+Obrazloženje|Zaposlenici imaju opciju ispisati sve prikupljene podatke za pojedina stajališta, linije i sl. Putnicima neće biti omogućeni strukturirani ispis.
 Način provjere|Zaposlenik će birati opciju ispis te će odabrati podatke koje žele da se ispišu uključujući vremenski period
 Prioritet[1-5]|2
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
@@ -125,8 +125,8 @@ Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 Identifikator|FZ-7
 -------------|----
 Zahtjev|Kupnja karata online
-Obrazloženje|Korisnici će moći obaviti kupnju karata online 
-Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju te dobiti QR kod kupljene karte
+Obrazloženje|Korisnici će moći obaviti sigurnu online kupnju karata te će dobiti QR kod karte koju će moći pregledati kod izbornika _moje karte_
+Način provjere|Kupci će putem sustava _WS Pay_ Obaviti online transakciju. Ukoliko je došlo do transakcije korisnici dobivaju  QR kod karte.
 Prioritet[1-5]|1
 Izvor/porijeklo|Dokument "Korisnički zahtjevi - Gradski prijevoz"
 
